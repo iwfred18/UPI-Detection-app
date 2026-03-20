@@ -1,0 +1,8 @@
+# Git ignore rules
+
+# Dependency directories
+node_modules/
+
+# Build output
+.next/
+built/

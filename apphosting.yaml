@@ -1,0 +1,9 @@
+# Firebase App Hosting configuration
+
+# Replace the placeholder values with your own configuration settings.
+hosting:
+  public: "build"
+  ignore:
+    - firebase.json
+    - **/.*
+    - **/node_modules/**
